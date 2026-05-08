@@ -9,7 +9,7 @@ I lead the Lab for Mathematical Methods in Computer Vision and Machine Learning 
 | [CSSD](https://github.com/mstorath/CSSD) | Smoothing splines for signals with discontinuities | MATLAB, Rust, Python | `pip install cssd` |
 | [MumfordShah2D](https://github.com/mstorath/MumfordShah2D) | Edge-preserving 2D smoothing via Mumford-Shah | MATLAB | — |
 | [CircleMedianFilter](https://github.com/mstorath/CircleMedianFilter) | Fast median filter for circle-valued data (phase, orientation) | MATLAB, C++, Python | `pip install pycirclemedianfilter` |
-| [DCEBE](https://github.com/mstorath/DCEBE) | Bolus arrival time estimation for DCE-MRI | Python, C++ | (port in progress) |
+| [DCEBE](https://github.com/mstorath/DCEBE) | Bolus arrival time estimation for DCE-MRI | Python, Matlab | `pip install dcebe` |
 
 ### Collaborations
 
