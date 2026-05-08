@@ -1,6 +1,6 @@
 ## Martin Storath
 
-I lead the [Lab for Mathematical Methods in Computer Vision and Machine Learning](<lab-url>) at THWS. The lab maintains the following open-source toolkits for **variational methods in signal and image processing**:
+I lead the Lab for Mathematical Methods in Computer Vision and Machine Learning at THWS. The lab maintains the following open-source toolkits for **variational methods in signal and image processing**:
 
 | Repository | What it does | Languages | Install |
 |---|---|---|---|
