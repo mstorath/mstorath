@@ -4,7 +4,7 @@ I lead the Lab for Mathematical Methods in Computer Vision and Machine Learning 
 
 | Repository | What it does | Languages | Install |
 |---|---|---|---|
-| [Pottslab](https://github.com/mstorath/Pottslab) *(flagship)* | Multilabel image segmentation via the Potts / piecewise-constant Mumford-Shah model | Java, MATLAB, Python | `pip install pottslab` |
+| [Pottslab](https://github.com/mstorath/Pottslab) | Multilabel image segmentation via the Potts / piecewise-constant Mumford-Shah model | Java, MATLAB, Python | `pip install pottslab` |
 | [L1TV](https://github.com/mstorath/L1TV) | Exact L1-TV regularisation of real- or circle-valued signals | MATLAB, Rust, Python | `pip install l1tv` |
 | [CSSD](https://github.com/mstorath/CSSD) | Cubic smoothing splines for signals with discontinuities | MATLAB, Rust, Python | `pip install cssd` |
 | [MumfordShah2D](https://github.com/mstorath/MumfordShah2D) | Edge-preserving image restoration via the Mumford-Shah model | MATLAB, Java, Rust, Python | `pip install mumfordshah2d` |
